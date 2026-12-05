@@ -65,7 +65,7 @@ The system also publishes telemetry to Thinger.io for real-time visualization.
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/fatima448/smart-solar-energy.git
 cd smart-solar-energy
 ```
 
@@ -98,7 +98,7 @@ python energy_manager.py
 
 Open the ESP32 project in Wokwi and start the simulation.
 
-Wokwi project: YOUR_WOKWI_PROJECT_URL
+Wokwi project: https://wokwi.com/projects/481468520103425025
 
 ### 6. Monitor the system
 
